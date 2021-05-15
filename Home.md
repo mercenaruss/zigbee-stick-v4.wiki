@@ -1,4 +1,3 @@
-Welcome to the zigbee-stick-v4 wiki!
 # ZigStar
 
 ![](/files/images/3DDefault.PNG)
